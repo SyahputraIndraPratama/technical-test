@@ -1,0 +1,99 @@
+﻿{
+  "results": [
+    {
+      "room": {
+        "name": "Product C",
+        "id": 12458,
+        "image_url": "https://picsum.photos/id/1018/200/300",
+        "participant": [
+          {
+            "id": "admin@mail.com",
+            "name": "Admin",
+            "role": 0
+          },
+          {
+            "id": "agent@mail.com",
+            "name": "Agent C",
+            "role": 1
+          },
+          {
+            "id": "customer@mail.com",
+            "name": "Customer Loyal",
+            "role": 2
+          }
+        ]
+      },
+      "comments": [
+        {
+          "id": 900001,
+          "type": "text",
+          "message": "Halo, selamat malam",
+          "sender": "customer@mail.com"
+        },
+        {
+          "id": 900002,
+          "type": "text",
+          "message": "Malam",
+          "sender": "agent@mail.com"
+        },
+        {
+          "id": 900003,
+          "type": "text",
+          "message": "Ada yang bisa saya bantu?",
+          "sender": "agent@mail.com"
+        },
+        {
+          "id": 900004,
+          "type": "text",
+          "message": "Saya ingin bertanya tentang stok Product C. Apakah ada panduan penggunaan produknya?",
+          "sender": "customer@mail.com"
+        },
+        {
+          "id": 900005,
+          "type": "text",
+          "message": "Ada kak.",
+          "sender": "agent@mail.com"
+        },
+        {
+          "id": 900006,
+          "type": "pdf",
+          "message": "Berikut panduan lengkap penggunaan Product C (PDF).",
+          "media_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+          "sender": "agent@mail.com"
+        },
+        {
+          "id": 900007,
+          "type": "text",
+          "message": "Terima kasih! Saya lihat dulu file-nya.",
+          "sender": "customer@mail.com"
+        },
+        {
+          "id": 900008,
+          "type": "image",
+          "message": "Oh ya, saya juga kirim foto produk saya. Apakah ini versi terbaru?",
+          "media_url": "https://picsum.photos/seed/productC/400/250",
+          "sender": "customer@mail.com"
+        },
+        {
+          "id": 900009,
+          "type": "text",
+          "message": "Ya, betul! Itu versi terbaru dengan kemasan baru.",
+          "sender": "agent@mail.com"
+        },
+        {
+          "id": 900010,
+          "type": "video",
+          "message": "Berikut video singkat cara penyimpanan produk agar lebih awet.",
+          "media_url": "https://www.w3schools.com/html/mov_bbb.mp4",
+          "sender": "agent@mail.com"
+        },
+        {
+          "id": 900009,
+          "type": "text",
+          "message": "Videonya sangat membantu! Terima kasih atas penjelasannya 🙏",
+          "sender": "customer@mail.com"
+        }
+      ]
+    }
+  ]
+}
